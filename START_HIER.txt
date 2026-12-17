@@ -1,0 +1,12 @@
+IRON LOG – GitHub Pages
+
+1) Kostenfreies GitHub-Konto unter https://github.com anlegen/anmelden.
+2) Neues PUBLIC Repository namens ironlog erstellen (README beim Erstellen nicht erforderlich).
+3) Unter Add file > Upload files die Dateien index.html, manifest.webmanifest, sw.js und den Ordner icons/ (mit beiden PNGs) hochladen, Commit changes.
+4) Repository > Settings > Pages > Source: Deploy from a branch > Branch: main > Folder: /(root) > Save.
+5) Nach erfolgreicher Bereitstellung: https://DEIN-BENUTZERNAME.github.io/ironlog/ in Safari öffnen.
+6) In Safari Teilen > Zum Home-Bildschirm > Hinzufügen.
+
+HINWEIS: Der Quellcode wird bei GitHub Free im öffentlichen Repository sichtbar. Deine Trainingseinträge werden jedoch nicht auf GitHub gespeichert, sondern lokal in deinem Browser/Gerät. Regelmäßig eine JSON-Sicherung exportieren, besonders vor Browser-/Handywechsel.
+
+Wenn die App bisher nur in der iPhone-Dateivorschau geöffnet wurde, wurden dort vermutlich keine Trainingseinträge gespeichert.
